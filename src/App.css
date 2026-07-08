@@ -1,0 +1,86 @@
+:root {
+  --creme: #FDFBF7;
+  --rosa-claro: #F3E5E0;
+  --marrom: #5D4037;
+  --rosa-escuro: #D7A9A0;
+  --fonte-escrita: 'Dancing Script', cursive;
+}
+
+body { margin: 0; font-family: sans-serif; background-color: var(--creme); color: var(--marrom); }
+
+.header { 
+  text-align: center; 
+  padding: 40px 20px; 
+  background-image: url('./assets/head.jpeg');
+  background-size: cover;
+  background-position: center 85%;
+  background-repeat: no-repeat;
+}
+
+.logo-header { max-width: 200px; height: auto; }
+
+.hero { background-color: var(--rosa-claro); padding: 40px 20px; text-align: center; }
+.hero h2 { font-family: var(--fonte-escrita); font-size: 2.5rem; }
+
+.grid-produtos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.card { background: white; padding: 20px; border-radius: 15px; text-align: center; }
+.card-foto { width: 100%; height: 220px; object-fit: cover; border-radius: 10px; }
+.card h4 { font-family: var(--fonte-escrita); font-size: 1.8rem; margin: 10px 0; }
+
+.btn-pedido {
+  display: block;
+  background-color: var(--rosa-escuro);
+  color: white;
+  text-decoration: none;
+  padding: 12px;
+  border-radius: 50px;
+  margin-top: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--rosa-escuro);
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-weight: bold;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.cta-button:hover {
+  background-color: #C2958D;
+}
+
+.novidades {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: var(--rosa-claro);
+  margin-top: 40px;
+}
+
+.novidades h3 {
+  font-family: var(--fonte-escrita);
+  font-size: 2.2rem;
+  color: var(--marrom);
+  margin-bottom: 15px;
+}
+
+.novidades p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.footer { text-align: center; padding: 30px; font-size: 0.8rem; }
